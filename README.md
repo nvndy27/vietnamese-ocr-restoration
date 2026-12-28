@@ -147,5 +147,3 @@ NAFNet by Chen et al., ECCV 2022 (MIT). Checkpoints converted by
 [nafnet-rs](https://github.com/jacobsparts/nafnet-rs). Sentences from
 [UD_Vietnamese-VTB](https://github.com/UniversalDependencies/UD_Vietnamese-VTB) (CC BY-SA 4.0). Photos from
 [MDPBench](https://huggingface.co/datasets/Delores-Lin/MDPBench) (Apache-2.0), not included here.
-
-Project by [Nguyen Van Duy](https://github.com/nvndy27). Code, experiments and this text were produced with Claude (Anthropic).
