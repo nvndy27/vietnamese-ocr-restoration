@@ -52,7 +52,7 @@ Curved paper makes the reading order ambiguous, so the score is word F1, which i
   <img alt="Words read correctly on each of twelve photos, with and without the check" src="figures/photos-light.png">
 </picture>
 
-Where no ✕ is visible, the result with and without the check is the same.
+Where no ✕ is visible, the results with and without the check are almost identical.
 
 | Word F1, % | No restoration | Unsharp mask | NAFNet | NAFNet + check |
 | --- | ---: | ---: | ---: | ---: |
