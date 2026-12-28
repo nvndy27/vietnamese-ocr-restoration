@@ -1,0 +1,6 @@
+weights/*
+!weights/.gitkeep
+data/photos/
+results/*.part*.csv
+__pycache__/
+.pytest_cache/

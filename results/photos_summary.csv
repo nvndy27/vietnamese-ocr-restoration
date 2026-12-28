@@ -1,0 +1,9 @@
+ocr,method,photos,pages,mean_f1,change,change_lo,change_hi,better,worse
+tesseract,none,12,7,50.4,0.0,0.0,0.0,0,0
+tesseract,classic_deblur,12,7,54.6,4.3,1.2,7.7,8,3
+tesseract,nafnet_deblur,12,7,24.5,-25.9,-45.1,-7.7,5,7
+tesseract,guarded_nafnet_deblur,12,7,55.8,5.4,3.1,7.8,8,2
+easyocr,none,12,7,39.0,0.0,0.0,0.0,0,0
+easyocr,classic_deblur,12,7,43.1,4.1,2.2,5.6,11,1
+easyocr,nafnet_deblur,12,7,23.0,-16.0,-38.2,2.9,5,7
+easyocr,guarded_nafnet_deblur,12,7,46.7,7.7,3.3,13.5,11,0
